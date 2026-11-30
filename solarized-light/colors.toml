@@ -1,0 +1,32 @@
+# Solarized light — official palette (Ethan Schoonover)
+mode = "light"
+
+accent = "#268bd2"
+selection = "#eee8d5"
+muted = "#93a1a1"
+
+background = "#fdf6e3"
+dark_background = "#eee8d5"
+darker_background = "#eee8d5"
+lighter_background = "#fdf6e3"
+
+foreground = "#657b83"
+dark_foreground = "#93a1a1"
+light_foreground = "#839496"
+bright_foreground = "#586e75"
+
+red = "#dc322f"
+yellow = "#b58900"
+orange = "#cb4b16"
+green = "#859900"
+cyan = "#2aa198"
+blue = "#268bd2"
+magenta = "#d33682"
+brown = "#586e75"
+
+bright_red = "#cb4b16"
+bright_yellow = "#b58900"
+bright_green = "#859900"
+bright_cyan = "#2aa198"
+bright_blue = "#268bd2"
+bright_magenta = "#6c71c4"

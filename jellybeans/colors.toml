@@ -1,0 +1,32 @@
+# Jellybeans — after the classic Vim colorscheme by nanotech
+mode = "dark"
+
+accent = "#fad07a"
+selection = "#404040"
+muted = "#888888"
+
+background = "#151515"
+dark_background = "#101010"
+darker_background = "#0b0b0b"
+lighter_background = "#262626"
+
+foreground = "#e8e8d3"
+dark_foreground = "#888888"
+light_foreground = "#c7c7c7"
+bright_foreground = "#ffffff"
+
+red = "#cf6a4c"
+yellow = "#fad07a"
+orange = "#ffb964"
+green = "#99ad6a"
+cyan = "#8fbfdc"
+blue = "#8197bf"
+magenta = "#c6b6ee"
+brown = "#a57a4c"
+
+bright_red = "#e8876b"
+bright_yellow = "#ffe2a3"
+bright_green = "#b5c98a"
+bright_cyan = "#b2dbef"
+bright_blue = "#a3b6dd"
+bright_magenta = "#f0a0c0"

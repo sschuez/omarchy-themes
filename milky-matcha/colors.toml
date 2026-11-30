@@ -1,0 +1,32 @@
+# Milky Matcha — exact palette from hipsterusername/omarchy-milkmatcha-light-theme
+mode = "light"
+
+accent = "#7a9461"
+selection = "#e0d9c8"
+muted = "#d6ccb9"
+
+background = "#f4f1e8"
+dark_background = "#e8e2d5"
+darker_background = "#d6ccb9"
+lighter_background = "#f0ebe0"
+
+foreground = "#5c6a53"
+dark_foreground = "#7a8670"
+light_foreground = "#5c6a53"
+bright_foreground = "#4a5642"
+
+red = "#c65f5f"
+yellow = "#d4a574"
+orange = "#d4a574"
+green = "#7a9461"
+cyan = "#6fa695"
+blue = "#7a92a5"
+magenta = "#a17a8f"
+brown = "#8b7355"
+
+bright_red = "#d67b7b"
+bright_yellow = "#e6bb8a"
+bright_green = "#8fac70"
+bright_cyan = "#82c2ae"
+bright_blue = "#92aec4"
+bright_magenta = "#b892a5"
