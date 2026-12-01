@@ -15,7 +15,7 @@ with `Super+Ctrl+Shift+Space` or `omarchy theme set "<Name>"`.
 
 | Theme | Mode | What |
 |---|---|---|
-| `hearth` | light | My own: a dimmed parchment base, deep brown text, terracotta accent. Neovim uses Omarchy's generated scheme |
+| `hearth` | light | My own: a dimmed parchment base, deep brown text, terracotta accent, with golden autumn paintings. Neovim uses Omarchy's generated scheme |
 | `gruvbox-light-soft` | light | Gruvbox light, soft contrast, the official palette. Neovim: `gruvbox.nvim` |
 | `everforest-light-soft` | light | Everforest light, soft background, the official palette; terminal colours as in sainnhe's original Vim scheme (bright = normal). Neovim: `everforest-nvim` |
 | `kanagawa-lotus` | light | Kanagawa Lotus, the official palette. Neovim: `kanagawa.nvim` (lotus) |
@@ -58,8 +58,10 @@ Public-domain paintings and prints, scaled to cover 5120×2880.
 | Solarized | Eugène Boudin, *Beach of Trouville* | [Wikimedia](https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Boudin_-_Beach_of_Trouville_-_Google_Art_Project.jpg) |
 | | Eugène Boudin, *Beach at Trouville* | [Wikimedia](https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne-Louis_Boudin_-_Beach_at_Trouville_-_Google_Art_Project.jpg) |
 | | Joaquín Sorolla, *María on the Beach at Biarritz* (1906), Museo Sorolla | [Wikimedia](https://commons.wikimedia.org/wiki/File:(Sorolla_Museum)_-_Maria,_plage_de_Biarritz_par_Joaqu%C3%ADn_Sorolla_y_Bastida.jpg) |
-| Hearth | Willem Claesz. Heda, *Still Life* | [Wikimedia](https://commons.wikimedia.org/wiki/File:Willem_Claesz._Heda_-_Still_Life_-_Google_Art_Project.jpg) |
-| | Pieter Claesz, *Still Life* | [Wikimedia](https://commons.wikimedia.org/wiki/File:Still_Life_-_Pieter_Claesz.jpg) |
+| Hearth | Isaac Levitan, *Golden Autumn* (1895), Tretyakov Gallery | [Wikimedia](https://commons.wikimedia.org/wiki/File:Levitan_Zolotaya_Osen.jpg) |
+| | Claude Monet, *Autumn on the Seine at Argenteuil* (1873) | [Wikimedia](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Automne_sur_la_Seine_Argenteuil_(1873).jpg) |
+| | Isaac Levitan, *Golden Autumn. Slobodka* (1889), Russian Museum | [Wikimedia](https://commons.wikimedia.org/wiki/File:Isaac_Levitan_-_Golden_autumn._Slobodka_-_Google_Art_Project.jpg) |
+| | Alfred Sisley, *Banks of the Loing, Autumn Effect* (1881) | [Wikimedia](https://commons.wikimedia.org/wiki/File:Alferd_Sisley_-_Banks_of_the_Loing_-_Autumn_Effect,_1881_-_Google_Art_Project.jpg) |
 | Jellybeans | Jelly beans, code lines and a plain backdrop, drawn in the palette | Made for this repo |
 
 ## Adding a theme
