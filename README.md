@@ -7,7 +7,7 @@ the wallpapers are large, the way Omarchy keeps its own in
 
 Installed by `install-themes.sh` in
 [omarchy-supplement](https://github.com/sschuez/omarchy-supplement): it clones
-this repo to `~/Code/omarchy-themes` and links each theme folder into
+this repo to `~/Code/omarchy/themes` and links each theme folder into
 `~/.config/omarchy/themes`, so editing either path edits this repo. Switch
 with `Super+Ctrl+Shift+Space` or `omarchy theme set "<Name>"`.
 
@@ -68,5 +68,5 @@ Public-domain paintings and prints, scaled to cover 5120×2880.
 
 Make it in `~/.config/omarchy/themes/<slug>/` (Omarchy's `omarchy-make-theme`
 skill covers how), move the folder here, link it back with
-`ln -s ~/Code/omarchy-themes/<slug> ~/.config/omarchy/themes/<slug>`, and add
+`ln -s ~/Code/omarchy/themes/<slug> ~/.config/omarchy/themes/<slug>`, and add
 the slug to `THEMES` in omarchy-supplement's `install-themes.sh`.
